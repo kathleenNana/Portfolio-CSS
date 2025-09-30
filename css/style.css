@@ -1,0 +1,77 @@
+*{ /*classe globale elle s'applique sur toute la page on y insère 2 propriétés: les marges par défaut*/
+    margin: 0; /* on enlève les marges par défaut du html espace qui sépare 2 balises à l'exterieur d'une balise */
+    padding: 0;/*espace à l'interieur d'une balise*/
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+/*changer la police de toute la page*/
+}
+:root { /* permet de définir tout ce qu'on veut comme couleur identique sur notre page*/
+   --blanc: #ffff;
+   --violet: #b18c8c;
+   --light: #ffffffd7;
+   --noir: #070707fb;
+   --rouge: #ec0707;
+   --rouge-fonce: #c20b0b;
+   --orange: #d66d16;
+   --vert:#0ceb7b;
+}
+.navigation{
+    /*background-color: var(--blanc);*/
+    color: var(--blanc);
+    background-color:var(--orange); /*background color ajouter une couleur d'arrière plan*/
+    display: flex; /* permet d'aligner des éléments sur la meme ligne*/
+    justify-content: space-between; /*défini l'alignement space veut dire occupe tout l'espace de la page*/
+    align-items: center; 
+    padding-top: 20px; /*pour ajouter de l'espace*/
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 20px;
+    align-items: center; /*permet d'aligner les éléments verticalement au centre*/
+}
+.menu{
+    display: flex;
+    gap: 10px; /* espace entre les éléments du menu (acceuil, a propos etc.)*/
+    align-items: center;
+}
+.menu-item {
+    display: flex;
+gap: 10px;
+}
+.menu-item a { /* pour toucher les ancres definies dans html et permet d'enlever les soulignements*/
+    text-decoration: none; /*je ne veux pas la décoration de html*/
+    color: var(--blanc); /* définie une couleur au texte du menu*/
+    text-transform: uppercase; /*mettre le texte en majuscule*/
+transition: all .5s ease; /*pour l'effet hover avec la souris sur chaque élément du menu*/
+}
+.menu-item a:hover { /* hover lorsque la souris passe au dessus alors action ex change de couleur*/
+color: var(--rouge-fonce);
+}
+.bouton-cv {
+    text-decoration: none;
+    color:var(--blanc);
+    background-color: var(--vert);
+    padding: 10px;
+    border-radius: 8px; /* arrondir les coins d'un éléments*/
+   }
+
+.bouton-cv:hover{
+background-color: var(--blanc);
+color: var(--rouge);
+}
+.mapresentation{
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+}
+/*
+.box-1{border:none;}
+.box-2{border:5px hidden red;}
+.box-3{border:5px solid orange;}
+.box-4{border:5px dashed orange;}
+.box-5{border:5px dotted orange;}
+.box-6{border:5px double orange;}
+.box-7{border:5px groove orange;}
+.box-8{border:5px ridge orange;}
+.box-9{border:5px inset orange;}
+.box-10{border:5px outset orange;}*/
